@@ -33,7 +33,7 @@ images), scored by pycocotools.
 
 ## Highlights
 
-- **18x faster than PyTorch on the CPU, with the same accuracy.** TensorRT runs
+- **3.6x faster than PyTorch on the same GPU, with the same accuracy.** TensorRT runs
   the model in FP16, and the image preparation and box filtering run on the
   GPU too. That move alone cut latency from 11 ms to 4–5 ms.
 - **INT8 that works.** Quantising the whole model scores 0.000 mAP, because box
